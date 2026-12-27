@@ -2,7 +2,7 @@
 
 Fun games for players
 
-We are an experimental software lab that wears the AI slop label proudly, the way punk wore its noise: AI is our co-designer for research and wild mechanics, and humans keep the bar on whether a game is actually fun. We build small, fast games inside tight constraints, with no dark patterns and no accounts.
+We are an experimental software lab. AI is our co-designer for research and wild mechanics, and humans keep the bar on whether a game is actually fun. We build small, fast games inside tight constraints, with no dark patterns and no accounts.
 
 Studio site and devlog: https://slopwair.com
 
